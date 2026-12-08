@@ -8,6 +8,14 @@ A custom **NVIDIA Profile Inspector** configuration package (`AFRICANOV1.nip`) t
 
 ---
 
+## 📋 Requirements
+
+- **OS:** Windows 10 / Windows 11 (64-bit)
+- **GPU:** NVIDIA GeForce GPU with up-to-date NVIDIA drivers installed
+- **Tools:** **WinRAR** or **7-Zip** (to extract `.rar` archives)
+
+---
+
 ## 📦 Package Contents
 
 Inside `AFRICANO_Nvidia_Inspector_Profiles.rar` (`Nvidia Inspector Profiles/`):
@@ -19,15 +27,25 @@ Inside `AFRICANO_Nvidia_Inspector_Profiles.rar` (`Nvidia Inspector Profiles/`):
 
 ## 🚀 Download & Installation
 
-1. **Download** `AFRICANO_Nvidia_Inspector_Profiles.rar` from the [**Latest Release**](https://github.com/africano213/Setting-nvidia-profile/releases/latest) (or directly from the repository).
+1. **Download** [`AFRICANO_Nvidia_Inspector_Profiles.rar`](https://github.com/africano213/Setting-nvidia-profile/blob/main/AFRICANO_Nvidia_Inspector_Profiles.rar) directly from the repository (or check [**Releases**](https://github.com/africano213/Setting-nvidia-profile/releases)).
 2. **Extract** the archive using **WinRAR** or **7-Zip**.
-3. **Import the Profile**:
+3. **Backup Current Settings (Recommended):**
    - Run `nvidiaProfileInspector.exe` as **Administrator**.
+   - Click the **Export current profile** icon in the top toolbar to save a backup of your existing configuration.
+4. **Import & Apply the Profile:**
    - Click the **Import profile(s)** icon in the top toolbar (or drag and drop `AFRICANOV1.nip` onto the window).
    - Select `AFRICANOV1.nip` and click **Open**.
    - Click **Apply changes** in the top-right corner.
 
 ---
 
+## 🔄 Restoring Default Settings
+
+If you ever want to revert the changes:
+- Import your previously exported backup `.nip` file, **or**
+- Click **Restore current profile to NVIDIA defaults** (the green NVIDIA icon in the top toolbar of `nvidiaProfileInspector.exe`) and click **Apply changes**.
+
+---
+
 ## ⚠️ Note
-- It is recommended to **export/backup your current NVIDIA profile** (using the Export button in NVIDIA Profile Inspector) or create a **Windows System Restore Point** before applying changes.
+- It is recommended to **export/backup your current NVIDIA profile** and create a **Windows System Restore Point** before applying any driver configuration changes.
